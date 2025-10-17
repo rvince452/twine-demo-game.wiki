@@ -12,6 +12,10 @@ Next, I use Visual Code to show me all the files and it has great search and sea
 
 Finally, I had Copilot integrate my project with Github. So now I have source control on all the files and Github even builds the game for me (though I can build locally as well).
 
+For example, I prompted Copilot like this:
+
+    Look through all the twee files and collect all passages that are not referenced or included by any other passage. Then place them in 99_unused.twee.
+
 [[Twine‐Sugarcube-Cookbook]]
 
 
